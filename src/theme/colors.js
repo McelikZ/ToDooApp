@@ -1,0 +1,15 @@
+export default{
+  primary: '#278d8d',
+  secondary: '#b3f4e0',
+  primaryDark :"#25625e",
+  tealDark:"#1d5a58", 
+  deepTeal:"#1d5a58",
+  tealGreen:"#25625e",
+  dateText:'#d5db9a',
+  backgroundDark:"#5b586aff",
+  backgroundLight:'#fff6df',
+  error: '#f44336',
+  background: '#ffffff',
+  textPrimary: '#212121',
+  textSecondary: '#757575',
+};
